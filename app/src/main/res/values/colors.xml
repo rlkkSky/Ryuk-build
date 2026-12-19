@@ -1,0 +1,13 @@
+<resources>
+    <color name="ryuk_bg">#0F0F12</color>
+    <color name="ryuk_surface">#1A1A20</color>
+    <color name="ryuk_surface2">#23232B</color>
+    <color name="ryuk_accent">#D43C5A</color>
+    <color name="ryuk_accent_dark">#A82E46</color>
+    <color name="ryuk_text">#F2F2F2</color>
+    <color name="ryuk_text_dim">#A8A8B3</color>
+    <color name="ryuk_user_bubble">#2A2A35</color>
+    <color name="ryuk_ai_bubble">#3A1820</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

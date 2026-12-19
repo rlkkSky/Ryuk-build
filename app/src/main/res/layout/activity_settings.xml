@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ryuk_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Configurações do Ryuk"
+            android:textColor="@color/ryuk_text"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Modo de IA" android:textColor="@color/ryuk_accent" android:textStyle="bold"/>
+        <RadioGroup android:id="@+id/modeGroup" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/modeMyAi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Minha IA (iniciante, ensinável)" android:textColor="@color/ryuk_text"/>
+            <RadioButton android:id="@+id/modeApi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="API direta (standalone)" android:textColor="@color/ryuk_text"/>
+            <RadioButton android:id="@+id/modeServer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Servidor OpenCode (cliente)" android:textColor="@color/ryuk_text"/>
+        </RadioGroup>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Servidor OpenCode (modo cliente)" android:textColor="@color/ryuk_accent" android:textStyle="bold"/>
+        <EditText android:id="@+id/etServerUrl" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="http://127.0.0.1:4096 (URL do servidor)" android:inputType="textUri" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="API direta (modo standalone)" android:textColor="@color/ryuk_accent" android:textStyle="bold"/>
+        <EditText android:id="@+id/etApiBase" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Base URL (ex: https://api.openai.com/v1)" android:inputType="textUri" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <EditText android:id="@+id/etApiKey" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="API key (sua chave)" android:inputType="textPassword" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <EditText android:id="@+id/etApiModel" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Modelo (ex: gpt-4o-mini)" android:inputType="text" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Minha IA (nome, regras e memória)" android:textColor="@color/ryuk_accent" android:textStyle="bold"/>
+        <EditText android:id="@+id/etAiName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nome da IA" android:inputType="textPersonName" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <EditText android:id="@+id/etRules" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:hint="Regras que a IA deve seguir (você manda)" android:inputType="textMultiLine" android:minLines="5" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <EditText android:id="@+id/etTeach" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Ensinar algo agora (adiciona à memória)" android:inputType="textMultiLine" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <Button android:id="@+id/btnTeach" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Adicionar ensinamento" android:textAllCaps="false"/>
+        <TextView android:id="@+id/tvMemory" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Memória: (vazia)" android:textColor="@color/ryuk_text_dim" android:textSize="12sp"/>
+        <Button android:id="@+id/btnClearMemory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Limpar memória" android:textAllCaps="false"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Aparência" android:textColor="@color/ryuk_accent" android:textStyle="bold"/>
+        <EditText android:id="@+id/etFontColor" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Cor da fonte (#RRGGBB)" android:inputType="text" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <EditText android:id="@+id/etAccentColor" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Cor de destaque (#RRGGBB)" android:inputType="text" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <EditText android:id="@+id/etFontSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Tamanho da fonte (ex: 16)" android:inputType="numberDecimal" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Nuvem / conta (para não ocupar espaço)" android:textColor="@color/ryuk_accent" android:textStyle="bold"/>
+        <CheckBox android:id="@+id/cbCloud" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ativar sync na nuvem" android:textColor="@color/ryuk_text"/>
+        <EditText android:id="@+id/etEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Seu e-mail (login/identificação)" android:inputType="textEmailAddress" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <EditText android:id="@+id/etCloudEndpoint" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Endpoint da nuvem (URL que recebe o JSON)" android:inputType="textUri" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <EditText android:id="@+id/etCloudToken" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Token da nuvem (opcional)" android:inputType="textPassword" android:textColor="@color/ryuk_text" android:textColorHint="@color/ryuk_text_dim"/>
+        <Button android:id="@+id/btnSync" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sincronizar agora" android:textAllCaps="false"/>
+
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:backgroundTint="@color/ryuk_accent" android:text="Salvar configurações" android:textAllCaps="false" android:textColor="@color/white"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Ryuk v1 — baseado no conceito do OpenCode Mobile (MIT). A IA real depende do modo: seu servidor OpenCode ou a API que você configurar. A 'Minha IA' aprende pelas regras/memória que você ensinar." android:textColor="@color/ryuk_text_dim" android:textSize="12sp"/>
+    </LinearLayout>
+</ScrollView>

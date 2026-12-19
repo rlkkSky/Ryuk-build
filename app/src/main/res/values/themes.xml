@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.Ryuk" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/ryuk_accent</item>
+        <item name="colorPrimaryDark">@color/ryuk_accent_dark</item>
+        <item name="colorAccent">@color/ryuk_accent</item>
+        <item name="android:statusBarColor">@color/ryuk_bg</item>
+        <item name="android:navigationBarColor">@color/ryuk_bg</item>
+        <item name="android:windowBackground">@color/ryuk_bg</item>
+        <item name="android:textColor">@color/ryuk_text</item>
+        <item name="android:textColorHint">@color/ryuk_text_dim</item>
+        <item name="android:editTextColor">@color/ryuk_text</item>
+    </style>
+</resources>
